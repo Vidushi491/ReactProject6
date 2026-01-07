@@ -1,0 +1,43 @@
+*{
+  margin:0;
+  padding: 0;
+  box-sizing: border-box;
+}
+html,
+body{
+      height: 100%;
+      width: 100%;
+}
+body {
+  min-height: 100vh;
+  color: white;
+
+  background:
+    linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)),
+    url("https://i.pinimg.com/736x/77/7a/78/777a781fbcdb27aed622bc191507fafb.jpg");
+
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+h1{
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  font-size:100px;
+  text-decoration: underline;
+  white-space: narrow;
+}
+.nav{
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 20px 40px;
+}
+.nav div{
+  display: flex;
+  align-items: center;
+  gap: 40px;
+  background-color: whitesmoke;
+}

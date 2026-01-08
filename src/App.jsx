@@ -4,6 +4,8 @@ import Home from './pages/Home.jsx'
 import About from './pages/About.jsx'
 import Contact from './pages/Contact.jsx'
 import Product from './pages/Product.jsx'
+import Navbar from './components/Navbar.jsx'
+
 
 const App = () => {
   return (

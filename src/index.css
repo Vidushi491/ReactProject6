@@ -8,17 +8,16 @@ body{
       height: 100%;
       width: 100%;
 }
-body {
+.page {
   min-height: 100vh;
-  color: white;
-
-  background:
-    linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)),
-    url("https://i.pinimg.com/736x/77/7a/78/777a781fbcdb27aed622bc191507fafb.jpg");
-
   background-size: cover;
   background-position: center;
   background-repeat: no-repeat;
+  color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
 }
 h1{
   position: absolute;
@@ -39,5 +38,4 @@ h1{
   display: flex;
   align-items: center;
   gap: 40px;
-  background-color: whitesmoke;
 }

@@ -2,16 +2,14 @@ import React from 'react'
 
 const Contact = () => {
   return (
-    <div style={{
-      backgroundImage: 'url(/contact-bg.jpg)',
-      backgroundSize: 'cover',
-      backgroundPosition: 'center',
-      height: '100vh',
-      display: 'flex',
-      alignItems: 'center',
-      justifyContent: 'center'
-    }}>
-        <h1>Contact Page</h1>
+    <div
+      className="page"
+      style={{
+        backgroundImage:
+          'url("https://i.pinimg.com/736x/ad/a2/60/ada2605c15ab1136311caa40a7af90f0.jpg")',
+      }}
+    >
+      <h1>Contact Page</h1>
     </div>
   )
 }
